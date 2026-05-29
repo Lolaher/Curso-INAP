@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre Cubillejo de la Sierra</title>
+    <!-- Importamos una fuente elegante de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght=0,600;1,600&display=swap" rel="stylesheet">
+    <style>
+        /* Variables de color */
+        :root {
+            --primary-color: #2c4c3b; /* Verde bosque elegante */
+            --secondary-color: #d4a373; /* Tono tierra/madera */
+            --bg-color: #fcfbf9; /* Blanco roto para el fondo */
+            --text-color: #333333;
+        }
+
+        /* Estilos base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Cabecera (Hero Section) con foto real del entorno de la Sierra */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRyrwKQH5brC63rUA7dFNOPxzvBAv3aRfXu1W2HiQIkOGbbe6M6Mlq9IEwXBiUnW80bTftMZatR6fXIMto') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            font-weight: 300;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Sección de presentación */
+        .intro {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .intro h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        /* Galería de fotos (Grid) */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Sección de Información (Enlaces y Eventos) */
+        .info-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .info-card h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .info-card ul {
+            list-style: none;
+        }
+
+        .info-card ul li {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .info-card ul li::before {
+            content: "✦";
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .author {
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: var(--secondary-color);
+        }
+
+        /* Diseño Responsivo */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .info-section { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera con imagen real de fondo -->
+    <header class="hero">
+        <h1>Cubillejo de la Sierra</h1>
+        <p>Historia, naturaleza y tranquilidad en el corazón de la Sierra de Caldereros</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        
+        <!-- Presentación -->
+        <section class="intro">
+            <h2>Bienvenidos a nuestro pueblo</h2>
+            <p>Descubre la belleza de Cubillejo de la Sierra, un lugar donde el tiempo parece detenerse. Rodeado por el Monumento Natural de la Sierra de Caldereros, nuestro pueblo ofrece un refugio perfecto para los amantes de la naturaleza, la arqueología celtíbera y la tranquilidad rural. Pasea por sus calles, respira aire puro y conoce la hospitalidad de sus gentes.</p>
+        </section>
+
+        <!-- Galería con fotos reales de Cubillejo y Caldereros -->
+        <section class="gallery">
+            <img src="https://cubillejodelasierra.es/wp-content/uploads/2020/01/Cubillejo2.jpg" alt="Vista general de Cubillejo de la Sierra">
+            <img src="https://cubillejodelasierra.es/wp-content/uploads/2020/01/Cubillejo-pairon-suceso.jpg" alt="El Pairón de Cubillejo">
+            <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTULvmq_4cusPSZ0rX5eMC4BNPaA5xaAQtXLZK5R46U2tBUBzwVET6O1foGznIdOjS615QqEPijNvW9NHs" alt="Crestas rocosas y Castillo de Zafra en la Sierra de Caldereros">
+        </section>
+
+        <!-- Enlaces de Interés, Turismo y Patrimonio -->
+        <section class="info-section">
+            <div class="info-card">
+                <h3>Alojamiento y Turismo</h3>
+                <ul>
+                    <li>
+                        <strong>Casa Rural Sierra de Caldereros:</strong> <br>
+                        El lugar ideal para descansar en el pueblo. Dispone de acogedores espacios independientes, entre los que destaca su coqueto apartamento <em>"Trascastillo"</em> situado en la planta baja. <br>
+                        <a href="https://www.arsierracaldereros.com/" target="_blank" rel="noopener noreferrer">Visitar su página web &rarr;</a>
+                    </li>
+                    <li>
+                        <strong>Ruta de Trascastillo:</strong> <br>
+                        Atrévete a realizar senderismo ascendiendo hacia los impresionantes riscos elevados de la sierra, donde la roca y el paisaje se fusionan de forma única.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3>Patrimonio e Historia</h3>
+                <ul>
+                    <li>
+                        <strong>Yacimiento de Trascastillo:</strong> <br>
+                        En lo alto de la Sierra de Caldereros (a 1.200 metros de altitud) se asientan los restos del antiguo castro celtibérico de Trascastillo, un lugar estratégico de la Edad del Hierro construido con su característica mampostería de piedra colorada.
+                    </li>
+                    <li>
+                        <strong>Próximos eventos (Agosto):</strong> <br>
+                        Preparativos para las fiestas de verano. No te pierdas el programa de actividades de la Asociación Cultural, incluyendo los tradicionales juegos infantiles con castillos hinchables y la gran fiesta de la espuma.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página con tu nombre -->
+    <footer>
+        <p>Una iniciativa para dar a conocer la riqueza de nuestro entorno.</p>
+        <p>Página web diseñada y desarrollada por <span class="author">XXXX</span></p>
+        <p>&copy; 2026 Cubillejo de la Sierra. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
